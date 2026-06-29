@@ -1,0 +1,118 @@
+# Uzbek translations for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-06-29 17:58+0500\n"
+"PO-Revision-Date: 2026-06-29 15:21+0500\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: uz\n"
+"Language-Team: uz <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: bot/buttons/inline_button.py:10 bot/handlers/products.py:22
+msgid "👕 Clothes"
+msgstr "👕 Kiyimlar"
+
+#: bot/buttons/inline_button.py:11 bot/handlers/products.py:27
+msgid "📱 Electronics"
+msgstr "📱 Elektronika"
+
+#: bot/buttons/inline_button.py:12 bot/handlers/products.py:31
+msgid "🍏 Food"
+msgstr "🍏 Oziq-ovqat"
+
+#: bot/buttons/inline_button.py:13 bot/buttons/inline_button.py:28
+#: bot/buttons/inline_button.py:43 bot/buttons/inline_button.py:55
+msgid "⬅️ Back"
+msgstr "⬅️ Ortga"
+
+#: bot/buttons/inline_button.py:26
+msgid "👕 Shirts"
+msgstr "👕 Futbolkalar"
+
+#: bot/buttons/inline_button.py:27
+msgid "👖 Jeans"
+msgstr "👖 Shimlar"
+
+#: bot/buttons/inline_button.py:41
+msgid "📱 Smartphones"
+msgstr "📱 Smartfonlar"
+
+#: bot/buttons/inline_button.py:42
+msgid "💻 Laptops"
+msgstr "💻 Noutbuklar"
+
+#: bot/buttons/inline_button.py:53
+msgid "🍞 Bread"
+msgstr "🍞 Non"
+
+#: bot/buttons/inline_button.py:54
+msgid "🍫 Candies"
+msgstr "🍫 Shirinliklar"
+
+#: bot/buttons/reply_button.py:11
+msgid "📦 Products Section"
+msgstr "📦 Mahsulotlar bo'limi"
+
+#: bot/buttons/reply_button.py:12
+msgid "📞 Contact Us"
+msgstr "📞 Biz bilan bog'lanish"
+
+#: bot/buttons/reply_button.py:13
+msgid "🈳 Languages"
+msgstr ""
+
+#: bot/handlers/add_category.py:18
+msgid "🙅‍♂️ Unless you are an administrator, you cannot create categories"
+msgstr "🙅‍♂️ Agar administrator bolmasangiz, siz produkt qosha olmaysiz"
+
+#: bot/handlers/add_category.py:21
+msgid "🏷️ Enter a category name"
+msgstr ""
+
+#: bot/handlers/add_category.py:29
+msgid "🔥 Cool! Now enter a category id"
+msgstr ""
+
+#: bot/handlers/add_category.py:48
+msgid "🎉 Category created successfully!"
+msgstr ""
+
+#: bot/handlers/add_product.py:18
+msgid "🙅‍♂️ Unless you are an administrator, you cannot create products"
+msgstr ""
+
+#: bot/handlers/add_product.py:21
+msgid "🆔 Enter a category id"
+msgstr ""
+
+#: bot/handlers/add_product.py:29
+msgid "😎 Cool! Now enter a product name"
+msgstr ""
+
+#: bot/handlers/add_product.py:38
+msgid "🔥 Great! It is time to enter a product description"
+msgstr ""
+
+#: bot/handlers/add_product.py:57
+msgid "🎉 Product created successfully!"
+msgstr ""
+
+#: bot/handlers/products.py:11 bot/handlers/products.py:16
+#, fuzzy
+msgid "📦 Products Section:"
+msgstr "📦 Mahsulotlar bo'limi"
+
+#: bot/handlers/start.py:12 bot/handlers/start.py:19
+msgid "🏠 Main menu:"
+msgstr "🏠 Asosiy menyu:"
+

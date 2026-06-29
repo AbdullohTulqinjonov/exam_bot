@@ -1,0 +1,63 @@
+
+
+
+services:
+  db:
+    image: postgres:alpine
+    container_name: exam_market_db_container
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: "1"
+      POSTGRES_DB: module5_exam_bot
+    ports:
+      - "5433:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql
+
+  redis_server:
+    image: redis:alpine
+    container_name: redis_exam_container
+    restart: always
+    ports:
+      - "6379:6379"
+    command: >
+      redis-server
+      --save 20 1
+      --loglevel warning
+      --requirepass MySecurePassword123
+      --appendonly yes
+    volumes:
+      - redis_data:/data
+
+  bot:
+    build:
+      context: .
+      dockerfile: dockerfiles/bot_docker_file/Dockerfile
+    image: exam_market:alpine
+    container_name: exam_market_container
+    restart: always
+    depends_on:
+      - db
+      - redis_server
+    volumes:
+      - .:/app
+
+  web:
+    build:
+      context: .
+      dockerfile: dockerfiles/web_docker_file/Dockerfile
+    image: exam_market_web:alpine
+    container_name: exam_market_web_container
+    restart: always
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+    volumes:
+      - .:/app
+
+volumes:
+  pg_data:
+  redis_data:
+    driver: local
