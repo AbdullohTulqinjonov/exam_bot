@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-06-29 17:58+0500\n"
+"POT-Creation-Date: 2026-06-29 19:06+0500\n"
 "PO-Revision-Date: 2026-06-29 15:21+0500\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: uz\n"
@@ -32,6 +32,7 @@ msgstr "🍏 Oziq-ovqat"
 
 #: bot/buttons/inline_button.py:13 bot/buttons/inline_button.py:28
 #: bot/buttons/inline_button.py:43 bot/buttons/inline_button.py:55
+#: bot/buttons/inline_button.py:68
 msgid "⬅️ Back"
 msgstr "⬅️ Ortga"
 
@@ -69,15 +70,15 @@ msgstr "📞 Biz bilan bog'lanish"
 
 #: bot/buttons/reply_button.py:13
 msgid "🈳 Languages"
-msgstr ""
+msgstr "🈳 Tillar"
 
 #: bot/handlers/add_category.py:18
 msgid "🙅‍♂️ Unless you are an administrator, you cannot create categories"
-msgstr "🙅‍♂️ Agar administrator bolmasangiz, siz produkt qosha olmaysiz"
+msgstr "🙅‍♂️ Agar administrator bolmasangiz, siz mahsulot qosha olmaysiz"
 
 #: bot/handlers/add_category.py:21
 msgid "🏷️ Enter a category name"
-msgstr ""
+msgstr "🏷️ Kategoriya nomini yozing"
 
 #: bot/handlers/add_category.py:29
 msgid "🔥 Cool! Now enter a category id"
@@ -89,30 +90,38 @@ msgstr ""
 
 #: bot/handlers/add_product.py:18
 msgid "🙅‍♂️ Unless you are an administrator, you cannot create products"
-msgstr ""
+msgstr "🙅‍♂️ Agar administrator bolmasangiz, siz kategoriya qosha olmaysiz"
 
 #: bot/handlers/add_product.py:21
 msgid "🆔 Enter a category id"
-msgstr ""
+msgstr "🆔 Kategoriyani id sini kiriting"
 
 #: bot/handlers/add_product.py:29
 msgid "😎 Cool! Now enter a product name"
-msgstr ""
+msgstr "😎 Yaxshi! Mahsulot nomini yozing"
 
 #: bot/handlers/add_product.py:38
 msgid "🔥 Great! It is time to enter a product description"
-msgstr ""
+msgstr "🔥 Zo'r! Endi mahsulot tavsifini yozing"
 
 #: bot/handlers/add_product.py:57
 msgid "🎉 Product created successfully!"
-msgstr ""
+msgstr "🎉 Produkt muvaffaqiyatli qo'shildi"
 
 #: bot/handlers/products.py:11 bot/handlers/products.py:16
 #, fuzzy
 msgid "📦 Products Section:"
 msgstr "📦 Mahsulotlar bo'limi"
 
-#: bot/handlers/start.py:12 bot/handlers/start.py:19
+#: bot/handlers/start.py:14 bot/handlers/start.py:21
 msgid "🏠 Main menu:"
 msgstr "🏠 Asosiy menyu:"
+
+#: bot/handlers/start.py:26
+msgid "🈳 Choose the language:"
+msgstr "🈳 Tilni tanlang"
+
+#: bot/handlers/start.py:40
+msgid "🎉 Language changed successfully!"
+msgstr "🎉 Til muvaffaqiyatli o'zgartirildi"
 

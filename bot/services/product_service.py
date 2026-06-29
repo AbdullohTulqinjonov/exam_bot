@@ -29,25 +29,11 @@ def get_items(category_name:str):
     query = select(Product).where(Product.category_id == category_id)
 
     try:
-        shirts = session.execute(query).scalars().all()
+        products = session.execute(query).scalars().all()
 
-        if shirts is None:
+        if products is None:
             return []
-        return shirts
-    except Exception as e:
-        print(f"[ERROR]: {e}")
-        return []
-
-def get_jeans():
-    category_id = get_category_id("Jeans")
-    query = select(Product).where(Product.category_id == category_id)
-
-    try:
-        shirts = session.execute(query).scalars().all()
-
-        if shirts is None:
-            return []
-        return shirts
+        return products
     except Exception as e:
         print(f"[ERROR]: {e}")
         return []

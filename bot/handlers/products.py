@@ -38,7 +38,7 @@ async def shirts_handler(query: CallbackQuery):
     items = get_items("Shirts")
 
     for item in items:
-        await query.message.answer(item.name, item.description)
+        await query.message.answer(f"<b>{item.name}</b>\n{item.description}", parse_mode="HTML" )
 
 
 @dp.callback_query(F.data == "jeans")
@@ -47,7 +47,7 @@ async def jeans_handler(query: CallbackQuery):
     items = get_items("Jeans")
 
     for item in items:
-        await query.message.answer(item.name, item.description)
+        await query.message.answer(f"<b>{item.name}</b>\n{item.description}", parse_mode="HTML" )
 
 
 @dp.callback_query(F.data == "smartphones")
@@ -56,7 +56,7 @@ async def jeans_handler(query: CallbackQuery):
     items = get_items("Smartphones")
 
     for item in items:
-        await query.message.answer(item.name, item.description)
+        await query.message.answer(f"<b>{item.name}</b>\n{item.description}", parse_mode="HTML" )
 
 @dp.callback_query(F.data == "laptops")
 async def jeans_handler(query: CallbackQuery):
@@ -64,7 +64,7 @@ async def jeans_handler(query: CallbackQuery):
     items = get_items("Laptops")
 
     for item in items:
-        await query.message.answer(item.name, item.description)
+        await query.message.answer(f"<b>{item.name}</b>\n{item.description}", parse_mode="HTML" )
 
 @dp.callback_query(F.data == "bread")
 async def jeans_handler(query: CallbackQuery):
@@ -72,7 +72,7 @@ async def jeans_handler(query: CallbackQuery):
     items = get_items("Bread")
 
     for item in items:
-        await query.message.answer(item.name, item.description)
+        await query.message.answer(f"<b>{item.name}</b>\n{item.description}", parse_mode="HTML" )
 
 @dp.callback_query(F.data == "candies")
 async def jeans_handler(query: CallbackQuery):
@@ -80,7 +80,7 @@ async def jeans_handler(query: CallbackQuery):
     items = get_items("Sweet")
 
     for item in items:
-        await query.message.answer(item.name, item.description)
+        await query.message.answer(f"<b>{item.name}</b>\n{item.description}", parse_mode="HTML" )
 
 
 

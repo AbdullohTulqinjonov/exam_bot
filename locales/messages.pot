@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-06-29 17:58+0500\n"
+"POT-Creation-Date: 2026-06-29 19:06+0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,6 +31,7 @@ msgstr ""
 
 #: bot/buttons/inline_button.py:13 bot/buttons/inline_button.py:28
 #: bot/buttons/inline_button.py:43 bot/buttons/inline_button.py:55
+#: bot/buttons/inline_button.py:68
 msgid "⬅️ Back"
 msgstr ""
 
@@ -110,7 +111,15 @@ msgstr ""
 msgid "📦 Products Section:"
 msgstr ""
 
-#: bot/handlers/start.py:12 bot/handlers/start.py:19
+#: bot/handlers/start.py:14 bot/handlers/start.py:21
 msgid "🏠 Main menu:"
+msgstr ""
+
+#: bot/handlers/start.py:26
+msgid "🈳 Choose the language:"
+msgstr ""
+
+#: bot/handlers/start.py:40
+msgid "🎉 Language changed successfully!"
 msgstr ""
 

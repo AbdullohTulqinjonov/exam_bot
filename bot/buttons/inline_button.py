@@ -58,3 +58,16 @@ def food_button():
     builder.add(*buttons)
     builder.adjust(2, 1)
     return builder.as_markup()
+
+def language_button():
+    builder = InlineKeyboardBuilder()
+
+    buttons = [
+        InlineKeyboardButton(text="Uzbek 🇺🇿", callback_data="uzbek"),
+        InlineKeyboardButton(text="English 🇬🇧", callback_data="english"),
+        InlineKeyboardButton(text=_("⬅️ Back"), callback_data="main_menu"),
+    ]
+    builder.add(*buttons)
+
+    builder.adjust(2, 1)
+    return builder.as_markup()
